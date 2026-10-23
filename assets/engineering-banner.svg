@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Justice Oti-yeboah — Engineering Portfolio</title>
+  <desc id="desc">Dark engineering-themed banner with animated circuit traces, a glowing central chip, and electrical equations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091321"/><stop offset=".55" stop-color="#10283a"/><stop offset="1" stop-color="#0b1421"/></linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#83baff" stop-opacity=".15"/><stop offset=".5" stop-color="#8de0c0"/><stop offset="1" stop-color="#83baff" stop-opacity=".15"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b8d5e5" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#wire)" stroke-width="2"><path d="M0 82H180V128H300"/><path d="M0 270H130V225H300"/><path d="M1200 70H1030V120H900"/><path d="M1200 286H1060V235H900"/><path d="M90 0V54H210V96"/><path d="M1110 0V45H1000V88"/><path d="M90 360V310H215V270"/><path d="M1110 360V314H990V270"/></g>
+  <g fill="#8de0c0" filter="url(#glow)"><circle cx="180" cy="82" r="4"/><circle cx="300" cy="128" r="4"/><circle cx="130" cy="225" r="4"/><circle cx="1030" cy="70" r="4"/><circle cx="900" cy="120" r="4"/><circle cx="1060" cy="235" r="4"/></g>
+  <g transform="translate(490 44)"><rect width="220" height="220" rx="24" fill="#0b1c2a" stroke="#8de0c0" stroke-opacity=".65" stroke-width="2"/><rect x="18" y="18" width="184" height="184" rx="16" fill="#102b3b" stroke="#83baff" stroke-opacity=".35"/>
+    <g stroke="#8de0c0" stroke-width="3" stroke-linecap="round"><path d="M-15 45H0M-15 80H0M-15 115H0M-15 150H0M220 45H235M220 80H235M220 115H235M220 150H235"/><path d="M45 -15V0M80 -15V0M115 -15V0M150 -15V0M45 220V235M80 220V235M115 220V235M150 220V235"/></g>
+    <g fill="none" stroke="#8de0c0" stroke-width="2" opacity=".8"><path d="M48 58H88V78H132V58H172"/><path d="M48 162H82V142H138V162H172"/><path d="M54 110H75M145 110H166"/></g>
+    <text x="110" y="105" fill="#edf3f7" font-family="monospace" font-size="36" font-weight="700" text-anchor="middle">J<tspan fill="#8de0c0">.</tspan></text><text x="110" y="132" fill="#8de0c0" font-family="monospace" font-size="10" letter-spacing="2" text-anchor="middle">ENGINEERING</text>
+  </g>
+  <g fill="#8de0c0" font-family="monospace" font-size="16" opacity=".9"><text x="66" y="155">V = I × R</text><text x="66" y="180" fill="#83baff">P = V × I</text><text x="1000" y="155">BUILD / TEST</text><text x="1000" y="180" fill="#83baff">LEARN / REPEAT</text></g>
+  <text x="600" y="310" fill="#edf3f7" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle">JUSTICE OTI-YEBOAH</text><text x="600" y="338" fill="#a1b0c0" font-family="monospace" font-size="13" letter-spacing="3" text-anchor="middle">ELECTRICAL &amp; ELECTRONICS ENGINEERING</text>
+  <path d="M310 294H455M745 294H890" stroke="#8de0c0" stroke-opacity=".5"/><circle cx="300" cy="294" r="3" fill="#8de0c0"/><circle cx="900" cy="294" r="3" fill="#8de0c0"/>
+</svg>
